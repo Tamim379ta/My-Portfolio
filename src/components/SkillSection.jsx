@@ -12,8 +12,10 @@ import {
   SiTypescript,
   SiGithub,
   SiVercel,
+  SiPostgresql,
+  SiPostman,
 } from "react-icons/si";
-import { BiLogoVisualStudio } from "react-icons/bi";
+import { BiLogoPostgresql, BiLogoVisualStudio } from "react-icons/bi";
 
 
 const SkillSection = () => {
@@ -35,6 +37,7 @@ const SkillSection = () => {
         { name: "Node.js", icon: <SiNodedotjs className="text-green-400" /> },
         { name: "Express.js", icon: <SiExpress className="text-zinc-300" /> },
         { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
+        {name: "Postgre SQL", icon: <BiLogoPostgresql className="text-cyan-500"/>},
         { name: "JWT", icon: <SiJsonwebtokens className="text-pink-400" /> },
       ],
     },
@@ -43,8 +46,10 @@ const SkillSection = () => {
       skills: [
         { name: "Git", icon: <SiGit className="text-orange-500" /> },
         { name: "GitHub", icon: <SiGithub className="text-white" /> },
-         { name: "Vercel", icon: <SiVercel className="text-white" /> },
         { name: "VS Code", icon: <BiLogoVisualStudio  className="text-blue-400" /> },
+        {name: "Postman", icon: <SiPostman className="text-orange-500" /> },
+         { name: "Vercel", icon: <SiVercel className="text-white" /> },
+
       ],
     },
   ];

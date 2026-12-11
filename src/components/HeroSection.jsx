@@ -53,7 +53,7 @@ const HeroSection = () => {
               View Projects
             </Link>
             <a
-              href="/cv.pdf"
+              href="/assets/Tamim_Tahsan_Fullstack_Resume.pdf"
               download
               className="px-7 py-3 rounded-xl text-sm font-semibold text-white text-center border border-white/20 hover:border-white/40 transition-all duration-300"
               style={{

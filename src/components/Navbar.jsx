@@ -55,7 +55,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center gap-3">
             {/* Download CV */}
             <a
-              href="/cv.pdf"
+              href="/assets/Tamim_Tahsan_Fullstack_Resume.pdf"
               download
               className="px-5 py-2 text-sm font-semibold rounded-xl transition-all duration-300"
               style={{
@@ -151,7 +151,7 @@ const Navbar = () => {
             {/* Mobile CV + Hire Me */}
             <div className="flex gap-3 mt-3 pt-3 border-t border-white/10">
               <a
-                href="/cv.pdf"
+                href="/assets/Tamim_Tahsan_Fullstack_Resume.pdf"
                 download
                 className="flex-1 text-center px-4 py-2 text-sm font-semibold rounded-xl text-white transition-all duration-300"
                 style={{
