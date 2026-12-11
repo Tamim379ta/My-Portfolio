@@ -23,8 +23,8 @@ All projects live in `lib/projects.js`. To add a new one, add an object with `sl
 ## ⚙️ Run Locally
 
 ```bash
-git clone https://github.com/Tamim379ta/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Tamim379ta/My-Portfolio.git
+cd My-Portfolio
 npm install
 npm run dev
 ```
