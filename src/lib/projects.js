@@ -35,6 +35,24 @@ export const projects = [
       "Introduce a review and rating system so clients can leave feedback after case completion.",
     ],
   },
+    {
+  slug: "notesage",
+  title: "NoteSage",
+  description:
+    "An AI-powered study companion that turns lecture notes and PDFs into concise summaries and lets students chat with their documents using RAG.",
+  image: "/assets/notesage.png",
+  tech: ["Next.js", "TypeScript", "Tailwind", "MongoDB", "Groq"],
+  live: "https://note-sage-delta.vercel.app/",
+  github: "https://github.com/Tamim379ta/NoteSage",
+  challenges: [
+    "Building a RAG pipeline that retrieves the right document context so AI answers stay accurate and grounded in the uploaded material.",
+    "Streaming Groq Llama 3 responses smoothly to the chat UI while keeping the experience fast and responsive.",
+  ],
+  future: [
+    "Add flashcard and quiz generation so students can test themselves directly from their summaries.",
+    "Support OCR for scanned PDFs and export AI summaries as PDF for offline studying.",
+  ],
+},
   {
     slug: "bookbridge",
     title: "BookBridge",
@@ -89,40 +107,23 @@ export const projects = [
       "Introduce facility ratings and reviews so users can make more informed booking decisions.",
     ],
   },
-  {
-    slug: "qurbanihat",
-    title: "QurbaniHat",
-    description:
-      "A livestock booking platform with modern UI, featured animals, and responsive user experience.",
-    image: "/assets/qurbanihat.png",
-    tech: ["Next.js", "Tailwind", "MongoDB"],
-    live: "https://qurbani-hat.vercel.app/",
-    github: "https://github.com/Tamim379ta/QurbaniHat-",
-    challenges: [
-      "Designing a UI that feels trustworthy and clean for a niche marketplace audience.",
-      "Structuring the livestock data model to support various animal types, sizes, and pricing flexibly.",
-    ],
-    future: [
-      "Add user authentication so buyers can track their orders and booking history.",
-      "Integrate a payment gateway for online deposits and order confirmation.",
-    ],
-  },
-  {
-    slug: "english-janala",
-    title: "English Janala",
-    description:
-      "An English learning web application built with raw JavaScript featuring interactive UI and dynamic functionality.",
-    image: "/assets/english-janala.png",
-    tech: ["HTML", "CSS", "JavaScript"],
-    live: "https://tamim379ta.github.io/English-Janala/",
-    github: "https://github.com/Tamim379ta/English-Janala",
-    challenges: [
-      "Building dynamic UI interactions without any framework — all DOM manipulation done manually with vanilla JavaScript.",
-      "Structuring lesson content and progress tracking purely on the frontend without a backend or database.",
-    ],
-    future: [
-      "Rebuild with React for better state management and component reusability.",
-      "Add a backend to track user progress, scores, and completed lessons.",
-    ],
-  },
+
+  // {
+  //   slug: "qurbanihat",
+  //   title: "QurbaniHat",
+  //   description:
+  //     "A livestock booking platform with modern UI, featured animals, and responsive user experience.",
+  //   image: "/assets/qurbanihat.png",
+  //   tech: ["Next.js", "Tailwind", "MongoDB"],
+  //   live: "https://qurbani-hat.vercel.app/",
+  //   github: "https://github.com/Tamim379ta/QurbaniHat-",
+  //   challenges: [
+  //     "Designing a UI that feels trustworthy and clean for a niche marketplace audience.",
+  //     "Structuring the livestock data model to support various animal types, sizes, and pricing flexibly.",
+  //   ],
+  //   future: [
+  //     "Add user authentication so buyers can track their orders and booking history.",
+  //     "Integrate a payment gateway for online deposits and order confirmation.",
+  //   ],
+  // },
 ];
